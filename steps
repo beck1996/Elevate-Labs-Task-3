@@ -1,0 +1,90 @@
+To study basic networking concepts and analyze live network traffic using Wireshark by capturing packets, applying protocol filters, observing TCP handshakes, and identifying encrypted and unencrypted traffic.
+
+Tools / Software Used
+
+Wireshark
+
+Computer system with active Internet connection
+
+Operating System: Windows / Linux
+
+Theory
+
+Networking allows devices to communicate using standardized protocols. Each device is identified by an IP address and a MAC address. DNS is used to translate domain names into IP addresses. TCP is a reliable, connection-oriented protocol, whereas UDP is a faster, connectionless protocol. Wireshark is a network packet analyzer used to capture and analyze network traffic in real time.
+
+Procedure
+Step 1: Learning Basic Networking Concepts
+
+Studied IP address, MAC address, DNS, TCP, and UDP protocols.
+
+Understood the difference between reliable (TCP) and connectionless (UDP) communication.
+
+Step 2: Installing and Running Wireshark
+
+Installed Wireshark on the system.
+
+Launched the application and selected the active network interface.
+
+Started live packet capture.
+
+Step 3: Filtering Network Traffic
+
+Applied display filters to analyze specific protocols:
+
+http
+
+dns
+
+tcp
+
+Observed packets related to web browsing and DNS resolution.
+
+Step 4: Observing TCP Three-Way Handshake
+
+Identified TCP connection establishment process:
+
+SYN (Connection request)
+
+SYN-ACK (Acknowledgement)
+
+ACK (Connection confirmation)
+
+Step 5: Identifying Plain-Text and Encrypted Traffic
+
+Observed HTTP traffic where data was visible in plain text.
+
+Observed HTTPS traffic where data was encrypted and unreadable.
+
+Step 6: DNS Traffic Analysis
+
+Applied DNS filter.
+
+Observed DNS query and response packets.
+
+Identified domain name resolution to IP addresses.
+
+Step 7: Saving Packet Captures
+
+Saved captured packets in .pcap format for further analysis.
+
+Verified that the saved file could be reopened in Wireshark.
+
+Observations
+
+TCP communication uses a three-way handshake to establish connections.
+
+DNS converts domain names into IP addresses using UDP protocol.
+
+HTTP traffic is unencrypted and readable.
+
+HTTPS traffic is encrypted and secure.
+
+Wireshark effectively captures and analyzes live network traffic.
+
+Result
+
+Thus, basic networking concepts were studied and live network traffic was successfully captured and analyzed using Wireshark. Different protocols, TCP handshakes, DNS queries, and encrypted and unencrypted traffic were observed.
+
+Conclusion
+
+Wireshark is a powerful network analysis tool that helps in understanding network behavior, identifying protocol usage, and detecting insecure communication. This experiment provides a foundation for network security and traffic analysis.
